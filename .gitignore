@@ -1,0 +1,10 @@
+# Không đưa dữ liệu thật và các tệp sinh ra từ dữ liệu thật lên kho
+data/du_lieu.xlsx
+code/du_lieu_kem_fuzzy.xlsx
+code/KetQua.xlsx
+code/*.joblib
+code/du_bao_kqht.py
+code/cau_hinh_chot*.json
+code/figures/
+.ipynb_checkpoints/
+__pycache__/

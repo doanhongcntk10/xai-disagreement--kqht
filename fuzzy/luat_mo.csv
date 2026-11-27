@@ -1,0 +1,25 @@
+﻿Luat,Tang,He,Dieu_kien_1,Dieu_kien_2,Dieu_kien_3,IF,Bien_ra,THEN
+R1,Tầng 1,Học lực,gpa = cao,somontruot = it,,gpa = cao AND somontruot = it,hocluc_ra,tot
+R2,Tầng 1,Học lực,gpa = cao,somontruot = nhieu,,gpa = cao AND somontruot = nhieu,hocluc_ra,trung_binh
+R3,Tầng 1,Học lực,gpa = thap,somontruot = it,,gpa = thap AND somontruot = it,hocluc_ra,yeu
+R4,Tầng 1,Học lực,gpa = thap,somontruot = nhieu,,gpa = thap AND somontruot = nhieu,hocluc_ra,xau
+R5,Tầng 1,Tiến trình,gpachange = tang,tbtruot = it,,gpachange = tang AND tbtruot = it,tientrinh_ra,tot
+R6,Tầng 1,Tiến trình,gpachange = tang,tbtruot = nhieu,,gpachange = tang AND tbtruot = nhieu,tientrinh_ra,trung_binh
+R7,Tầng 1,Tiến trình,gpachange = giam,tbtruot = it,,gpachange = giam AND tbtruot = it,tientrinh_ra,trung_binh
+R8,Tầng 1,Tiến trình,gpachange = giam,tbtruot = nhieu,,gpachange = giam AND tbtruot = nhieu,tientrinh_ra,xau
+R9,Tầng 1,Hành vi,chuyencan = cao,renluyen = tot,,chuyencan = cao AND renluyen = tot,hanhvi_ra,tot
+R10,Tầng 1,Hành vi,chuyencan = cao,renluyen = kem,,chuyencan = cao AND renluyen = kem,hanhvi_ra,trung_binh
+R11,Tầng 1,Hành vi,chuyencan = thap,renluyen = tot,,chuyencan = thap AND renluyen = tot,hanhvi_ra,trung_binh
+R12,Tầng 1,Hành vi,chuyencan = thap,renluyen = kem,,chuyencan = thap AND renluyen = kem,hanhvi_ra,xau
+R13,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = tot,tientrinh = tot,hanhvi = tot,hocluc = tot AND tientrinh = tot AND hanhvi = tot,ruiro,rat_thap
+R14,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = tot,tientrinh = tot,hanhvi = xau,hocluc = tot AND tientrinh = tot AND hanhvi = xau,ruiro,thap
+R15,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = tot,tientrinh = xau,hanhvi = tot,hocluc = tot AND tientrinh = xau AND hanhvi = tot,ruiro,kha_thap
+R16,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = tot,tientrinh = xau,hanhvi = xau,hocluc = tot AND tientrinh = xau AND hanhvi = xau,ruiro,trung_binh
+R17,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = xau,tientrinh = tot,hanhvi = tot,hocluc = xau AND tientrinh = tot AND hanhvi = tot,ruiro,kha_cao
+R18,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = xau,tientrinh = tot,hanhvi = xau,hocluc = xau AND tientrinh = tot AND hanhvi = xau,ruiro,cao
+R19,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = xau,tientrinh = xau,hanhvi = tot,hocluc = xau AND tientrinh = xau AND hanhvi = tot,ruiro,rat_cao
+R20,Tầng 2,Tổng hợp (có học kỳ trước),hocluc = xau,tientrinh = xau,hanhvi = xau,hocluc = xau AND tientrinh = xau AND hanhvi = xau,ruiro,nghiem_trong
+R21,Tầng 2,Học kỳ 1,hocluc = tot,hanhvi = tot,,hocluc = tot AND hanhvi = tot,ruiro,rat_thap
+R22,Tầng 2,Học kỳ 1,hocluc = tot,hanhvi = xau,,hocluc = tot AND hanhvi = xau,ruiro,kha_thap
+R23,Tầng 2,Học kỳ 1,hocluc = xau,hanhvi = tot,,hocluc = xau AND hanhvi = tot,ruiro,cao
+R24,Tầng 2,Học kỳ 1,hocluc = xau,hanhvi = xau,,hocluc = xau AND hanhvi = xau,ruiro,nghiem_trong

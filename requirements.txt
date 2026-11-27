@@ -1,0 +1,12 @@
+# Python 3.13.18
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+scikit-fuzzy==0.5.0
+shap==0.54.1
+lime==0.2.0.1
+matplotlib
+openpyxl
+joblib
